@@ -1,0 +1,42 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "pytorch": "2.5.1+cu121",
+  "cuda_build": "12.1",
+  "seed": 17,
+  "timing_repeats": 5,
+  "full_output_ms": [
+    {
+      "n": 10000,
+      "cpu": 0.268,
+      "gpu_resident": 0.587,
+      "gpu_roundtrip": 1.062
+    },
+    {
+      "n": 100000,
+      "cpu": 0.575,
+      "gpu_resident": 0.793,
+      "gpu_roundtrip": 2.265
+    },
+    {
+      "n": 1000000,
+      "cpu": 5.547,
+      "gpu_resident": 3.738,
+      "gpu_roundtrip": 18.697
+    }
+  ],
+  "summary_only_million_ms": {
+    "cpu": 25.014099999680184,
+    "gpu_reuse": 8.42689999990398,
+    "gpu_one_off": 13.690899999346584
+  },
+  "traffic_multipliers": [
+    0.5,
+    1.0,
+    1.5
+  ],
+  "pit_now_scenario_shares": [
+    0.4991309940814972,
+    0.24988099932670593,
+    0.16649900376796722
+  ]
+}
